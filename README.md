@@ -4,6 +4,8 @@ A Bolna outbound voice agent that calls a passenger whose flight is cancelled, v
 
 Agent ID: `9e527c39-501c-4bc4-9fb0-97f313b0feb9`
 
+**Start here:** [prompt.md](prompt.md) (the live system prompt) and [evals.md](evals.md) (test cases and results).
+
 ## Flow
 
 ```mermaid
@@ -57,14 +59,14 @@ Safe templates are in [tools/](tools/). Base URL: `https://api-production-ace1b4
 
 1. Create a cascaded agent in Bolna with the settings above, add the 11 languages, set switching to "the caller requested for it", and clear the hand-in message in each language.
 2. Paste the welcome message: "Hello, this is Priya, IndiGo's automated assistant, calling about a cancelled flight. May I have your P N R and last name?"
-3. Paste the prompt from [docs/system-prompt.md](docs/system-prompt.md).
+3. Paste the prompt from [prompt.md](prompt.md).
 4. Add the four custom tools from `tools/`. Replace `<MESA_CLASS_KEY>` in Bolna only. Never commit a key.
 5. Add Transfer Call with a real agent number.
 6. Test with "Chat with agent", then "Web Call".
 
 ## Testing
 
-See [tests/test-log.md](tests/test-log.md): the original cases and new edge cases run in text chat, including what failed and how it was fixed.
+See [evals.md](evals.md): the original cases and new edge cases run in text chat, including what failed and how it was fixed.
 
 ## Feedback loop
 
