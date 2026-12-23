@@ -1,0 +1,9 @@
+# secrets and private material
+.env
+*.key
+*secret*
+*recording*
+*.mp3
+*.wav
+# the deck carries the student's name; submit it by link instead
+pitch/

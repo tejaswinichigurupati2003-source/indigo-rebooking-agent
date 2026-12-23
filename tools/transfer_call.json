@@ -1,0 +1,10 @@
+{
+  "note": "Bolna built-in Transfer Call tool, recorded from the UI settings. This is not an export.",
+  "name": "transfer_call",
+  "description": "Transfer when the caller asks for a person, agent or supervisor, disputes the cancellation, wants compensation, or get_booking has failed twice.",
+  "transfer_to": "<HUMAN_AGENT_NUMBER>",
+  "pre_call_message": {
+    "en": "I am handing you over to a team member now. Please stay on the line.",
+    "hi": "Main aapki call hamari team ke ek sadasya ko de rahi hoon. Kripya line par rahiye."
+  }
+}
