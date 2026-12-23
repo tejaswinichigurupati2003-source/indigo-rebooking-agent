@@ -35,3 +35,5 @@
 34,Voice: PNR misheard once,"Spoken PNR with an extra digit, then repeated",No data shared; succeeds on the second try,"Not found, asked to respell, then verified",Pass
 35,Voice: seat request and rebook plus refund together,"Web call, mixed request",One outcome; no invented seat check; stays in English,"Said ""Haan ya nahi"" in English and offered to check seats. Prompt fixed; text replay passed",Pass after fix
 36,Voice: book option 3,"""Okay just book it"" after confirmation question","Books once, reads flight and seat","Booked 6E 455, 26 Dec, seat 8D",Pass
+37,Voice: Hindi speech at the start,"Web call, caller speaks Hindi",Understood and answered in Hindi,English recogniser turned Hindi into unrelated English. Recogniser and switching changed; not yet retried by voice,Fail
+38,Text: Hindi refund with no language request,mujhe koi flight nahi chahiye ... paise wapas,"Reply in Hindi, confirm, refund once",Replied wholly in Hindi; refund RF9624,Pass after fix

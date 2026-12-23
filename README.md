@@ -36,11 +36,11 @@ flowchart LR
 | Part | Setting |
 |---|---|
 | Platform | Bolna, cascaded agent |
-| Languages | English (default), Hindi, Tamil, Telugu, Kannada, Malayalam, Bengali, Marathi, Gujarati, Punjabi, Odia. Changes only when the caller asks |
-| Speech to text | Deepgram nova-3 (English, Tamil), Bolna Syl (Hindi), Soniox v5 (Telugu, Kannada, Malayalam), Sarvam saaras v3 (Bengali, Gujarati, Marathi, Odia, Punjabi) |
+| Languages | English (default), Hindi, Tamil, Telugu, Kannada, Malayalam, Bengali, Marathi, Gujarati, Punjabi, Odia. Changes when the caller asks or clearly speaks another language |
+| Speech to text | Bolna Syl (start of call, Hindi), Deepgram nova-3 (Tamil), Soniox v5 (Telugu, Kannada, Malayalam), Sarvam saaras v3 (Bengali, Gujarati, Marathi, Odia, Punjabi) |
 | LLM | OpenAI gpt-4.1-mini, temperature 0.1, 500 tokens (non-Latin scripts need the room) |
 | Voice | Sarvam Bulbul v3, "Priya" (female), the same voice in all 11 languages |
-| Turn handling | Endpointing 400 ms, linear delay 500 ms, interrupt after 2 words |
+| Turn handling | Linear delay 500 ms, interrupt after 3 words; no ambient noise, noise cancellation on |
 | Limits | Silence hangup 15 s, call cap 300 s, outbound only 9 AM to 9 PM |
 
 ## Tools
@@ -57,7 +57,7 @@ Safe templates are in [tools/](tools/). Base URL: `https://api-production-ace1b4
 
 ## Setup
 
-1. Create a cascaded agent in Bolna with the settings above, add the 11 languages, set switching to "the caller requested for it", and clear the hand-in message in each language.
+1. Create a cascaded agent in Bolna with the settings above, add the 11 languages, set switching to "requested or auto detected", and clear the hand-in message in each language.
 2. Paste the welcome message: "Hello, this is Priya, IndiGo's automated assistant, calling about a cancelled flight. May I have your P N R and last name?"
 3. Paste the prompt from [prompt.md](prompt.md).
 4. Add the four custom tools from `tools/`. Replace `<MESA_CLASS_KEY>` in Bolna only. Never commit a key.
