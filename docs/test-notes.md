@@ -41,6 +41,10 @@ Reply latency 0.80, 1.68, 1.92, 2.01, 2.15 s. Across both calls, 10 turns: **med
 
 From a second review of Bolna's raw latency data (not rechecked by hand). Median / worst: speech to text 436 / 2219 ms, model first token 466 / 1058 ms, voice first audio 374 / 1440 ms. Tool calls about 0.2 to 0.6 s. These do not add up to end-to-end delay, which also includes end-of-turn waiting and language detection.
 
+## After the last changes
+
+One recogniser for all languages (except Odia), reply delay cut from 500 to 250 ms, shorter replies, and confirmation before switching beyond English and Hindi. Target reply latency is about 0.8 s. **Not measured by voice.** The last measured figure is median 1.34 s.
+
 ## Measured in execution logs
 
 | Item | Value | Source |

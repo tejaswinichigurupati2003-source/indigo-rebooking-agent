@@ -38,11 +38,11 @@ flowchart LR
 | Part | Setting |
 |---|---|
 | Platform | Bolna, cascaded agent |
-| Languages | English (default), Hindi, Tamil, Telugu, Kannada, Malayalam, Bengali, Marathi, Gujarati, Punjabi, Odia. Changes when the caller asks or clearly speaks another language |
-| Speech to text | Soniox v5 multilingual (start of call), Bolna Syl (Hindi), Deepgram nova-3 (Tamil), Soniox v5 (Telugu, Kannada, Malayalam), Sarvam saaras v3 (Bengali, Gujarati, Marathi, Odia, Punjabi) |
+| Languages | English (default), Hindi, Tamil, Telugu, Kannada, Malayalam, Bengali, Marathi, Gujarati, Punjabi, Odia. English and Hindi switch at once; other languages only after the caller confirms |
+| Speech to text | Soniox v5 multilingual for every language except Odia, Soniox v5 (Telugu, Kannada, Malayalam), Sarvam saaras v3 (Bengali, Gujarati, Marathi, Odia, Punjabi) |
 | LLM | OpenAI gpt-4.1-mini, temperature 0.1, 500 tokens (non-Latin scripts need the room) |
 | Voice | Sarvam Bulbul v3, "Priya" (female), the same voice in all 11 languages |
-| Turn handling | Linear delay 500 ms, interrupt after 3 words; no ambient noise, noise cancellation on |
+| Turn handling | Linear delay 250 ms, interrupt after 3 words; no ambient noise, noise cancellation on |
 | Limits | Silence hangup 15 s, call cap 300 s, outbound only 9 AM to 9 PM |
 
 ## Tools
