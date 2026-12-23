@@ -20,7 +20,7 @@
     "properties": {
       "pnr": {
         "type": "string",
-        "description": "6-character PNR, letters and digits, for example SB7K2P. Remove spaces."
+        "description": "6-character PNR starting with SB, for example SB7K2P. Remove spaces. If you heard it starting with B, add S in front."
       },
       "last_name": {
         "type": "string",
