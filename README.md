@@ -6,7 +6,7 @@ Agent ID: `9e527c39-501c-4bc4-9fb0-97f313b0feb9`
 
 **Start here:** [prompt.md](prompt.md) (the live system prompt) and [evals.csv](evals.csv) (test cases and results, with [notes](docs/test-notes.md)).
 
-Call log: [docs/call-history.md](docs/call-history.md).
+Call log: [call-logs](call-logs/).
 
 ## Flow
 
@@ -92,6 +92,7 @@ Notification plan: [docs/notify-action.md](docs/notify-action.md).
 - **Little voice evidence.** One English web call was measured (median reply 1.03 s, worst 1.64 s, $0.165). Voice in other languages and interruptions are not measured; speech recognition misheard a PNR once.
 - **Handoff in text chat** returns unavailable, and the agent sometimes repeats that to the caller.
 - **Translated filler lines** (lookup, silence, goodbye) were machine-written or auto-translated and have not been checked by a native speaker or heard on a call.
+- **Transfer fails on web calls.** A log review found the transfer tool returning "unsupported transfer provider freeswitch". The agent still says the handover line.
 - **No human answers the handoff.** The transfer number is a deliberate placeholder, so a real caller would be left waiting. Transfer also cannot run in text chat.
 - **No Telegram or email notification.** The sandbox exposes no notification endpoint, so none was configured. The agent is told never to claim it sent a message.
 - **Tool error and slow tool cases were not run.**

@@ -37,6 +37,10 @@ The latency excludes the pause the system waits before it treats the caller as f
 
 Reply latency 0.80, 1.68, 1.92, 2.01, 2.15 s. Across both calls, 10 turns: **median 1.34 s, worst 2.15 s**. Three web calls cost $0.331 for 5 min 9 s (about $0.064 per minute). Both calls used the Deepgram recogniser, before the switch to Soniox.
 
+## Per-component latency, four web calls
+
+From a second review of Bolna's raw latency data (not rechecked by hand). Median / worst: speech to text 436 / 2219 ms, model first token 466 / 1058 ms, voice first audio 374 / 1440 ms. Tool calls about 0.2 to 0.6 s. These do not add up to end-to-end delay, which also includes end-of-turn waiting and language detection.
+
 ## Measured in execution logs
 
 | Item | Value | Source |

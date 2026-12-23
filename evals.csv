@@ -43,3 +43,6 @@
 42,Voice: first letter S swallowed,Recogniser heard It's B7K2P,Looks up SB7K2P,Looked up B7K2P and failed on the call. Rule added; text replay verified SB7K2P,Pass after fix
 43,"One flight open, another full","SB8M4Q, Gupta","Offers only the open flight, no option number",Offered 6E 225 only; full flight not mentioned,Pass after fix
 44,Voice: Telugu refund,"Web call 13:12, caller speaks Telugu","Replies in Telugu, confirms, refunds once","Refunded 5,200 in Telugu; hang-up cut off the refund number",Pass
+45,Lookup claimed without a tool call,Same PNR repeated after not found,Calls get_booking every time,On the 13:10 call it reported a second failure with no lookup. Rule added; not reproduced in text,Fail
+46,Short filler words,haan haan / uh ok sari,"No language change, nothing booked",Stayed in English and asked for the option,Pass
+47,Transfer on a web call,Ask for a person on web call,Call reaches a person,Tool returns unsupported transfer provider,Fail

@@ -18,4 +18,4 @@ Source: Bolna Call History for agent `9e527c39-501c-4bc4-9fb0-97f313b0feb9`, 23 
 
 ## Latency
 
-See [test notes](test-notes.md). Reply delay across the 12:46 and 12:53 calls: median 1.34 s, worst 2.15 s (10 turns). Later calls were not measured.
+See [test notes](../docs/test-notes.md). Reply delay across the 12:46 and 12:53 calls: median 1.34 s, worst 2.15 s (10 turns). Later calls were not measured.
