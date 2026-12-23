@@ -37,7 +37,7 @@ flowchart LR
 |---|---|
 | Platform | Bolna, cascaded agent |
 | Languages | English (default), Hindi, Tamil, Telugu, Kannada, Malayalam, Bengali, Marathi, Gujarati, Punjabi, Odia. Changes when the caller asks or clearly speaks another language |
-| Speech to text | Bolna Syl (start of call, Hindi), Deepgram nova-3 (Tamil), Soniox v5 (Telugu, Kannada, Malayalam), Sarvam saaras v3 (Bengali, Gujarati, Marathi, Odia, Punjabi) |
+| Speech to text | Soniox v5 multilingual (start of call), Bolna Syl (Hindi), Deepgram nova-3 (Tamil), Soniox v5 (Telugu, Kannada, Malayalam), Sarvam saaras v3 (Bengali, Gujarati, Marathi, Odia, Punjabi) |
 | LLM | OpenAI gpt-4.1-mini, temperature 0.1, 500 tokens (non-Latin scripts need the room) |
 | Voice | Sarvam Bulbul v3, "Priya" (female), the same voice in all 11 languages |
 | Turn handling | Linear delay 500 ms, interrupt after 3 words; no ambient noise, noise cancellation on |

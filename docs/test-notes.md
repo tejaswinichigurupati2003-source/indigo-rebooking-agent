@@ -33,6 +33,10 @@ Voice-only fault found by reading settings, not by a call: tool filler lines and
 
 The latency excludes the pause the system waits before it treats the caller as finished.
 
+## Second web call (12:53, 2 min 3 s, $0.138)
+
+Reply latency 0.80, 1.68, 1.92, 2.01, 2.15 s. Across both calls, 10 turns: **median 1.34 s, worst 2.15 s**. Three web calls cost $0.331 for 5 min 9 s (about $0.064 per minute). Both calls used the Deepgram recogniser, before the switch to Soniox.
+
 ## Measured in execution logs
 
 | Item | Value | Source |

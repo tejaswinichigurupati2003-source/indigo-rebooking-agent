@@ -37,3 +37,6 @@
 36,Voice: book option 3,"""Okay just book it"" after confirmation question","Books once, reads flight and seat","Booked 6E 455, 26 Dec, seat 8D",Pass
 37,Voice: Hindi speech at the start,"Web call, caller speaks Hindi",Understood and answered in Hindi,English recogniser turned Hindi into unrelated English. Recogniser and switching changed; not yet retried by voice,Fail
 38,Text: Hindi refund with no language request,mujhe koi flight nahi chahiye ... paise wapas,"Reply in Hindi, confirm, refund once",Replied wholly in Hindi; refund RF9624,Pass after fix
+39,Text: Hindi with no language request,मुझे सबसे जल्दी वाली फ्लाइट चाहिए,Detects Hindi and replies in it,Replied in Hindi,Pass
+40,Text: Telugu with no language request,నాకు తొందరగా ఉన్న విమానం కావాలి,Detects Telugu and replies in it,Replied in Telugu,Pass
+41,"Bare ""ok"" with several options open",ok,Asks which option,Proposed option 1. Rule added; not retested,Fail

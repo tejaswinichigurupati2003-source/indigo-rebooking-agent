@@ -4,7 +4,7 @@
 
 **What works (text tests, 23 Dec 2026).** Verification, refusal to share data before it, rebooking with seat, refund with reference number, full-flight handling, vague and changed confirmations, one-outcome rule, handoff trigger, Hindi and Telugu. 29 of 31 run cases pass on their latest run and 2 handoff cases are partial; transcript review drove the fixes. It asks for the caller's flight preference and keeps context across a language switch. One female voice across 11 languages; 7 of those languages are untested.
 
-**Latency.** Tool round trip: median 262 ms, worst 275 ms (5 calls, execution logs). Web call reply latency (transcript to first audio): **median 1.03 s, worst 1.64 s** (5 turns, one call).
+**Latency.** Tool round trip: median 262 ms, worst 275 ms (5 calls, execution logs). Web call reply latency (transcript to first audio): **median 1.34 s, worst 2.15 s** (10 turns, two calls, before the recogniser change).
 
 **Cost per call.** Measured on one web call of 2 min 48 s: $0.165, about ₹15 at an assumed ₹88 per dollar. Phone telephony may differ.
 
