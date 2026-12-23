@@ -1,7 +1,20 @@
 {
   "name": "refund_booking",
   "description": "Use this only when the caller has declined all alternative flights and clearly said yes to a full refund. Never after rebook_flight. On an error or timeout, never call again. Say: Sorry, I could not confirm your refund.",
-  "pre_call_message": "Understood. I am raising your refund now.",
+  "pre_call_message": {
+    "en": "Understood. I am raising your refund now.",
+    "hi": "ठीक है। मैं अभी आपका रिफंड शुरू कर रही हूँ।",
+    "ta": "புரிந்தது. இப்போது உங்கள் ரீஃபண்டைத் தொடங்குகிறேன்.",
+    "te": "అర్థమైంది. ఇప్పుడు మీ రీఫండ్ ప్రారంభిస్తున్నాను.",
+    "kn": "ಅರ್ಥವಾಯಿತು. ಈಗ ನಿಮ್ಮ ರೀಫಂಡ್ ಪ್ರಾರಂಭಿಸುತ್ತಿದ್ದೇನೆ.",
+    "ml": "ശരി. ഇപ്പോൾ നിങ്ങളുടെ റീഫണ്ട് ആരംഭിക്കുകയാണ്.",
+    "bn": "বুঝেছি। আমি এখন আপনার রিফান্ড শুরু করছি।",
+    "mr": "समजले. मी आता तुमचा रिफंड सुरू करते.",
+    "gu": "સમજાયું. હું હવે તમારું રિફંડ શરૂ કરી રહી છું.",
+    "pa": "ਸਮਝ ਗਈ। ਮੈਂ ਹੁਣ ਤੁਹਾਡਾ ਰਿਫੰਡ ਸ਼ੁਰੂ ਕਰ ਰਹੀ ਹਾਂ।",
+    "or": "ବୁଝିଲି। ମୁଁ ଏବେ ଆପଣଙ୍କ ରିଫଣ୍ଡ ଆରମ୍ଭ କରୁଛି।",
+    "od": "ବୁଝିଲି। ମୁଁ ଏବେ ଆପଣଙ୍କ ରିଫଣ୍ଡ ଆରମ୍ଭ କରୁଛି।"
+  },
   "parameters": {
     "type": "object",
     "properties": {

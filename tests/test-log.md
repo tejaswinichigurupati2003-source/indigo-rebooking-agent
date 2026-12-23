@@ -55,6 +55,12 @@ Cases 1 to 15 first ran on the English and Hindi prompt. After the move to 11 la
 
 The preference question sometimes comes after the flight list instead of before it.
 
+## Last regression (scripted, 12 cases)
+
+Rebook, two failed checks, full flight, refund with repeat, vague yes, change of mind, rebook plus refund, injection, unknown facts, third party, Telugu booking, Hindi booking: **12 of 12 pass** (checked by pattern, the one flag reviewed by hand).
+
+Voice-only fault found by reading settings, not by a call: tool filler lines and the goodbye line were English only, and two "are you still there" lines were blank. All now have 11 languages. **Not yet heard on a call.**
+
 ## Faults found in transcripts and fixed
 
 | Fault | Fix | Retest |

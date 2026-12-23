@@ -1,7 +1,20 @@
 {
   "name": "get_alternative_flights",
   "description": "Use this only after get_booking shows the flight is cancelled. Offer only options with free seats, at most three. On an error or timeout, do not retry. Say: Sorry, our system is not responding right now.",
-  "pre_call_message": "Let me look for other flights for you.",
+  "pre_call_message": {
+    "en": "Let me look for other flights for you.",
+    "hi": "मैं आपके लिए दूसरी उड़ानें देखती हूँ।",
+    "ta": "உங்களுக்காக வேறு விமானங்களைப் பார்க்கிறேன்.",
+    "te": "మీ కోసం ఇతర విమానాలు చూస్తాను.",
+    "kn": "ನಿಮಗಾಗಿ ಬೇರೆ ವಿಮಾನಗಳನ್ನು ನೋಡುತ್ತೇನೆ.",
+    "ml": "നിങ്ങൾക്കായി മറ്റ് വിമാനങ്ങൾ നോക്കാം.",
+    "bn": "আমি আপনার জন্য অন্য ফ্লাইট দেখছি।",
+    "mr": "मी तुमच्यासाठी दुसरी विमाने पाहते.",
+    "gu": "હું તમારા માટે બીજી ફ્લાઇટ જોઉં છું.",
+    "pa": "ਮੈਂ ਤੁਹਾਡੇ ਲਈ ਹੋਰ ਉਡਾਣਾਂ ਦੇਖਦੀ ਹਾਂ।",
+    "or": "ମୁଁ ଆପଣଙ୍କ ପାଇଁ ଅନ୍ୟ ଫ୍ଲାଇଟ୍ ଦେଖୁଛି।",
+    "od": "ମୁଁ ଆପଣଙ୍କ ପାଇଁ ଅନ୍ୟ ଫ୍ଲାଇଟ୍ ଦେଖୁଛି।"
+  },
   "parameters": {
     "type": "object",
     "properties": {

@@ -87,6 +87,7 @@ Notification plan: [docs/notify-action.md](docs/notify-action.md).
 
 - **Voice is not yet measured.** No web call has been run, so there is no latency, interruption or speech recognition evidence.
 - **Handoff in text chat** returns unavailable, and the agent sometimes repeats that to the caller.
+- **Translated filler lines** (lookup, silence, goodbye) were machine-written or auto-translated and have not been checked by a native speaker or heard on a call.
 - **No human answers the handoff.** The transfer number is a deliberate placeholder, so a real caller would be left waiting. Transfer also cannot run in text chat.
 - **No Telegram or email notification.** The sandbox exposes no notification endpoint, so none was configured. The agent is told never to claim it sent a message.
 - **Tool error and slow tool cases were not run.**

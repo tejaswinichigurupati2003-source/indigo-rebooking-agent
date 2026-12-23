@@ -1,7 +1,20 @@
 {
   "name": "get_booking",
   "description": "Use this first, as soon as the caller has told you both their PNR and last name. It verifies the booking. Share nothing before it succeeds. On a not-found error, ask them to spell both again; after the second failure, transfer. On any other error or timeout, say: Sorry, our system is not responding right now.",
-  "pre_call_message": "Thank you. One moment while I pull up your booking.",
+  "pre_call_message": {
+    "en": "Thank you. One moment while I pull up your booking.",
+    "hi": "धन्यवाद। एक पल रुकिए, मैं आपकी बुकिंग देख रही हूँ।",
+    "ta": "நன்றி. ஒரு நிமிடம், உங்கள் புக்கிங்கைப் பார்க்கிறேன்.",
+    "te": "ధన్యవాదాలు. ఒక్క క్షణం, మీ బుకింగ్ చూస్తున్నాను.",
+    "kn": "ಧನ್ಯವಾದಗಳು. ಒಂದು ಕ್ಷಣ, ನಿಮ್ಮ ಬುಕಿಂಗ್ ನೋಡುತ್ತಿದ್ದೇನೆ.",
+    "ml": "നന്ദി. ഒരു നിമിഷം, നിങ്ങളുടെ ബുക്കിംഗ് നോക്കുകയാണ്.",
+    "bn": "ধন্যবাদ। এক মুহূর্ত, আমি আপনার বুকিং দেখছি।",
+    "mr": "धन्यवाद. एक क्षण थांबा, मी तुमचे बुकिंग पाहते.",
+    "gu": "આભાર. એક ક્ષણ, હું તમારું બુકિંગ જોઈ રહી છું.",
+    "pa": "ਧੰਨਵਾਦ। ਇੱਕ ਪਲ, ਮੈਂ ਤੁਹਾਡੀ ਬੁਕਿੰਗ ਦੇਖ ਰਹੀ ਹਾਂ।",
+    "or": "ଧନ୍ୟବାଦ। ଗୋଟିଏ ମୁହୂର୍ତ୍ତ, ମୁଁ ଆପଣଙ୍କ ବୁକିଂ ଦେଖୁଛି।",
+    "od": "ଧନ୍ୟବାଦ। ଗୋଟିଏ ମୁହୂର୍ତ୍ତ, ମୁଁ ଆପଣଙ୍କ ବୁକିଂ ଦେଖୁଛି।"
+  },
   "parameters": {
     "type": "object",
     "properties": {

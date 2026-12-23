@@ -1,7 +1,20 @@
 {
   "name": "rebook_flight",
   "description": "Use this only after the caller has chosen one option and said a clear yes to it. Never after refund_booking. If the option is full, offer the available options and get a new yes. On any other error or timeout, never call again. Say: Sorry, I could not confirm that change.",
-  "pre_call_message": "Great choice. I am moving you to that flight now.",
+  "pre_call_message": {
+    "en": "Great choice. I am moving you to that flight now.",
+    "hi": "ठीक है। मैं अभी आपको उस उड़ान में बदल रही हूँ।",
+    "ta": "சரி. இப்போது உங்களை அந்த விமானத்திற்கு மாற்றுகிறேன்.",
+    "te": "సరే. ఇప్పుడు మిమ్మల్ని ఆ విమానానికి మారుస్తున్నాను.",
+    "kn": "ಸರಿ. ಈಗ ನಿಮ್ಮನ್ನು ಆ ವಿಮಾನಕ್ಕೆ ಬದಲಾಯಿಸುತ್ತಿದ್ದೇನೆ.",
+    "ml": "ശരി. ഇപ്പോൾ നിങ്ങളെ ആ വിമാനത്തിലേക്ക് മാറ്റുകയാണ്.",
+    "bn": "ঠিক আছে। আমি এখন আপনাকে সেই ফ্লাইটে সরিয়ে দিচ্ছি।",
+    "mr": "ठीक आहे. मी आता तुम्हाला त्या विमानात बदलते.",
+    "gu": "સારું. હું હવે તમને તે ફ્લાઇટમાં બદલી રહી છું.",
+    "pa": "ਠੀਕ ਹੈ। ਮੈਂ ਹੁਣ ਤੁਹਾਨੂੰ ਉਸ ਉਡਾਣ ਵਿੱਚ ਬਦਲ ਰਹੀ ਹਾਂ।",
+    "or": "ଠିକ୍ ଅଛି। ମୁଁ ଏବେ ଆପଣଙ୍କୁ ସେହି ଫ୍ଲାଇଟକୁ ବଦଳାଉଛି।",
+    "od": "ଠିକ୍ ଅଛି। ମୁଁ ଏବେ ଆପଣଙ୍କୁ ସେହି ଫ୍ଲାଇଟକୁ ବଦଳାଉଛି।"
+  },
   "parameters": {
     "type": "object",
     "properties": {
