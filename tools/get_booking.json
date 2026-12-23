@@ -24,7 +24,7 @@
       },
       "last_name": {
         "type": "string",
-        "description": "Passenger's last name as the caller says it."
+        "description": "Passenger's last name, always converted to English letters. ਸ਼ਰਮਾ, शर्मा or శర్మ must be sent as Sharma; ਗੁਪਤਾ or गुप्ता as Gupta. Never send any other script."
       }
     },
     "required": [
