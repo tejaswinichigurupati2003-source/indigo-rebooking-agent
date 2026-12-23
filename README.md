@@ -87,7 +87,7 @@ Notification plan: [docs/notify-action.md](docs/notify-action.md).
 
 ## Known gaps
 
-- **Voice is not yet measured.** No web call has been run, so there is no latency, interruption or speech recognition evidence.
+- **Little voice evidence.** One English web call was measured (median reply 1.03 s, worst 1.64 s, $0.165). Voice in other languages and interruptions are not measured; speech recognition misheard a PNR once.
 - **Handoff in text chat** returns unavailable, and the agent sometimes repeats that to the caller.
 - **Translated filler lines** (lookup, silence, goodbye) were machine-written or auto-translated and have not been checked by a native speaker or heard on a call.
 - **No human answers the handoff.** The transfer number is a deliberate placeholder, so a real caller would be left waiting. Transfer also cannot run in text chat.

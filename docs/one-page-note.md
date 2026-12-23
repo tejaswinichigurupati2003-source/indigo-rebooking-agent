@@ -4,9 +4,9 @@
 
 **What works (text tests, 23 Dec 2026).** Verification, refusal to share data before it, rebooking with seat, refund with reference number, full-flight handling, vague and changed confirmations, one-outcome rule, handoff trigger, Hindi and Telugu. 29 of 31 run cases pass on their latest run and 2 handoff cases are partial; transcript review drove the fixes. It asks for the caller's flight preference and keeps context across a language switch. One female voice across 11 languages; 7 of those languages are untested.
 
-**Latency.** Tool round trip: median 262 ms, worst 275 ms (5 calls, execution logs). End-to-end voice latency: **not yet measured**.
+**Latency.** Tool round trip: median 262 ms, worst 275 ms (5 calls, execution logs). Web call reply latency (transcript to first audio): **median 1.03 s, worst 1.64 s** (5 turns, one call).
 
-**Cost per call.** Bolna lists $0.06 per minute. Estimate for a 2.5 minute call: $0.15, about ₹13 at an assumed ₹88 per dollar. **Estimate, not a measured call.**
+**Cost per call.** Measured on one web call of 2 min 48 s: $0.165, about ₹15 at an assumed ₹88 per dollar. Phone telephony may differ.
 
 **Business case (all estimates).**
 
@@ -16,10 +16,10 @@
 | Calls per month | ~12,000 | Assumes 1.5 passengers per booking |
 | Calls finished without a human | 60% | Assumption to test in the pilot |
 | Human call cost | ₹40 | Assumption |
-| AI call cost | ₹13 | Estimate above, paid on every call |
-| Monthly saving | ~₹1.3 lakh | 12,000 x (0.6 x 40 - 13) |
+| AI call cost | ₹15 | One measured web call, paid on every call |
+| Monthly saving | ~₹1.1 lakh | 12,000 x (0.6 x 40 - 15) |
 | Set-up cost | ₹5 lakh | Assumption |
-| Payback | ~4 months | 5 / 1.3 |
+| Payback | ~4.5 months | 5 / 1.1 |
 
 A disruption month is far larger: reports citing DGCA put December 2025 IndiGo cancellations at over 9 lakh passengers affected. That speed of response, more than the normal-month saving, is the case for voice AI.
 

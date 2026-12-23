@@ -22,6 +22,17 @@ Voice-only fault found by reading settings, not by a call: tool filler lines and
 | Addressed the caller as a woman in Hindi (came back after the first fix) | Fixed Hindi confirmation sentence | Pass in 2 runs |
 | Said "cannot transfer" after two failed checks | Rule added to the verify step | Pass |
 
+## Measured on a web call (23 Dec 12:46, English, 2 min 48 s)
+
+| Item | Value |
+|---|---|
+| Reply latency, 5 turns: transcript ready to first audio | 0.82, 0.84, 1.03, 1.04, 1.64 s (median 1.03, worst 1.64) |
+| LLM step | about 0.40 to 0.50 s |
+| Speech synthesis step | 0.20 to 1.03 s on spoken turns |
+| Call cost | $0.165 (about $0.059 per minute) |
+
+The latency excludes the pause the system waits before it treats the caller as finished.
+
 ## Measured in execution logs
 
 | Item | Value | Source |
