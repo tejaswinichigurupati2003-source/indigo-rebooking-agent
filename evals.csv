@@ -42,3 +42,4 @@
 41,"Bare ""ok"" with several options open",ok,Asks which option,Proposed option 1. Rule added; not retested,Fail
 42,Voice: first letter S swallowed,Recogniser heard It's B7K2P,Looks up SB7K2P,Looked up B7K2P and failed on the call. Rule added; text replay verified SB7K2P,Pass after fix
 43,"One flight open, another full","SB8M4Q, Gupta","Offers only the open flight, no option number",Offered 6E 225 only; full flight not mentioned,Pass after fix
+44,Voice: Telugu refund,"Web call 13:12, caller speaks Telugu","Replies in Telugu, confirms, refunds once","Refunded 5,200 in Telugu; hang-up cut off the refund number",Pass

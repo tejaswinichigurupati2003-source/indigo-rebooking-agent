@@ -6,6 +6,8 @@ Agent ID: `9e527c39-501c-4bc4-9fb0-97f313b0feb9`
 
 **Start here:** [prompt.md](prompt.md) (the live system prompt) and [evals.csv](evals.csv) (test cases and results, with [notes](docs/test-notes.md)).
 
+Call log: [docs/call-history.md](docs/call-history.md).
+
 ## Flow
 
 ```mermaid
