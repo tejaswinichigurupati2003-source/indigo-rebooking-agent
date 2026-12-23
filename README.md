@@ -4,7 +4,7 @@ A Bolna outbound voice agent that calls a passenger whose flight is cancelled, v
 
 Agent ID: `9e527c39-501c-4bc4-9fb0-97f313b0feb9`
 
-**Start here:** [prompt.md](prompt.md) (the live system prompt) and [evals.md](evals.md) (test cases and results).
+**Start here:** [prompt.md](prompt.md) (the live system prompt) and [evals.csv](evals.csv) (test cases and results, with [notes](docs/test-notes.md)).
 
 ## Flow
 
@@ -66,7 +66,7 @@ Safe templates are in [tools/](tools/). Base URL: `https://api-production-ace1b4
 
 ## Testing
 
-See [evals.md](evals.md): the original cases and new edge cases run in text chat, including what failed and how it was fixed.
+See [evals.csv](evals.csv): the original cases and new edge cases run in text chat, including what failed and how it was fixed.
 
 ## Feedback loop
 
