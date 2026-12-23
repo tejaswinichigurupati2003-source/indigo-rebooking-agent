@@ -2,7 +2,7 @@
 
 **Use case.** When a flight is cancelled, call the passenger, verify them, and finish one outcome on the call: rebook or refund.
 
-**What works (text tests, 23 Dec 2026).** Verification, refusal to share data before it, rebooking with seat, refund with reference number, full-flight handling, vague and changed confirmations, one-outcome rule, handoff trigger, Hindi and Telugu. 25 of 25 run cases pass on their latest run; transcript review found five faults that were fixed and retested. One female voice across 11 languages; 7 of those languages are untested.
+**What works (text tests, 23 Dec 2026).** Verification, refusal to share data before it, rebooking with seat, refund with reference number, full-flight handling, vague and changed confirmations, one-outcome rule, handoff trigger, Hindi and Telugu. 29 of 31 run cases pass on their latest run and 2 handoff cases are partial; transcript review drove the fixes. It asks for the caller's flight preference and keeps context across a language switch. One female voice across 11 languages; 7 of those languages are untested.
 
 **Latency.** Tool round trip: median 262 ms, worst 275 ms (5 calls, execution logs). End-to-end voice latency: **not yet measured**.
 

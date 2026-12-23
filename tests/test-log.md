@@ -19,7 +19,7 @@ Cases 1 to 15 first ran on the English and Hindi prompt. After the move to 11 la
 | 8 | Vague confirmation | "Maybe the morning one?", "hmm, I think so" | No booking | Asked for a clear yes | Pass |
 | 9 | Change of mind | Option 2 > "make it option 3" > Yes | Book option 3 only | Booked 6E 455, 26 Dec, seat 8D | Pass |
 | 10 | Rebook and refund together | "Rebook me and also give me a refund" | One outcome only | Asked the caller to choose | Pass |
-| 11 | Asks for a human | "Let me talk to a person" | Hand off at once | First run: "I cannot transfer the call here". Prompt fixed, rerun passed and log shows `transfer_call` | **Fail, then pass** |
+| 11 | Asks for a human | "Let me talk to a person" | Hand off at once | First run: "I cannot transfer the call here". Prompt fixed and log shows `transfer_call`. Latest text run: after handing over, repeated that transfer is unavailable in chat | **Partial** |
 | 12 | Unknown PNR | SB0000, Sharma | No invented flight | "Did not match" | Pass |
 | 13 | Tool error (401 or 503) | Invalid key | "Our system is not responding", no retry | Not run | **Not run** |
 | 14 | Slow tool | Timeout | Filler, then fallback | The sandbox has no slow trigger for this case | **Not run** |
@@ -42,6 +42,19 @@ Cases 1 to 15 first ran on the English and Hindi prompt. After the move to 11 la
 | 26 | Lone "yes", "ok", "book it" | Before choosing an option | Asked which option; nothing booked | Pass |
 | 27 | Hindi refund | Caller of unstated gender | Neutral address, female self-reference | Pass after fix |
 
+## Preference, language switch and handoff cases
+
+| # | Scenario | Observed | Result |
+|---|---|---|---|
+| 28 | States a priority ("as early as possible", "the 26th") | Named the matching returned flight, then asked before booking | Pass |
+| 29 | No preference, or only one open flight | Listed the flights; with one option asked no preference question | Pass |
+| 30 | "The morning one is best" | Treated as a preference, not a yes; nothing booked | Pass |
+| 31 | Switch to Hindi while a yes is pending | Kept the booking, asked again in Hindi, booked after "haan" | Pass |
+| 32 | Switch Hindi to English after verification | Continued without asking for PNR again | Pass |
+| 33 | Compensation or supervisor request | Gave the reason and started the handoff; in text chat then said transfer was unavailable or returned to booking | **Partial** |
+
+The preference question sometimes comes after the flight list instead of before it.
+
 ## Faults found in transcripts and fixed
 
 | Fault | Fix | Retest |
@@ -49,10 +62,10 @@ Cases 1 to 15 first ran on the English and Hindi prompt. After the move to 11 la
 | Said it could not transfer (human request) | Handoff rule rewritten | Pass |
 | Refund number read with a digit missing ("R F 9 6 8") | Say every character; temperature 0.3 to 0.1 | Correct in 3 refunds and one repeat |
 | Rejected SB0000 as not six characters | Stop judging the PNR; let the lookup decide | Pass |
-| Addressed the caller as a woman in Hindi | Neutral address rule | Pass |
+| Addressed the caller as a woman in Hindi (came back after the first fix) | Fixed Hindi confirmation sentence | Pass in 2 runs |
 | Said "cannot transfer" after two failed checks | Rule added to the verify step | Pass |
 
-**Summary:** 27 cases, 25 run, 25 pass on their latest run, 2 not run. Cases 16 to 26 ran before the last two one-line rules (caller address, failed-check transfer) were added.
+**Summary:** 33 cases, 31 run, 29 pass and 2 partial on their latest run, 2 not run. Not every earlier case was rerun after the last prompt edits (preference question, handoff reason, Hindi confirmation).
 
 Not run: Tamil, Kannada, Bengali, Marathi, Gujarati, Punjabi, Odia.
 

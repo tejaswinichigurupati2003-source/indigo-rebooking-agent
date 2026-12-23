@@ -77,9 +77,16 @@ Transcript review found real faults that single happy-path checks missed, so the
 
 For a pilot, Bolna Extractions could tag each call with outcome, language and handoff reason. It is not configured.
 
+## Caller preferences and handoff
+
+When two or more flights are open, the agent asks what matters most and compares only the returned dates and times. A preference never counts as a yes. A language change keeps the verified booking. Before a transfer the agent says why; Bolna's transfer tool has no summary field, so the team member receives no context.
+
+Notification plan: [docs/notify-action.md](docs/notify-action.md).
+
 ## Known gaps
 
 - **Voice is not yet measured.** No web call has been run, so there is no latency, interruption or speech recognition evidence.
+- **Handoff in text chat** returns unavailable, and the agent sometimes repeats that to the caller.
 - **No human answers the handoff.** The transfer number is a deliberate placeholder, so a real caller would be left waiting. Transfer also cannot run in text chat.
 - **No Telegram or email notification.** The sandbox exposes no notification endpoint, so none was configured. The agent is told never to claim it sent a message.
 - **Tool error and slow tool cases were not run.**
